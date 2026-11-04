@@ -81,7 +81,7 @@ export default function App() {
         /* Estilos da Seção Promocional (Ocultável) */
         .secao-promocional-fundo {
             background-color: #0b2b16; 
-            background-image: linear-gradient(rgba(11, 43, 22, 0.7), rgba(11, 43, 22, 0.7)), url('/1.png');
+            background-image: linear-gradient(rgba(11, 43, 22, 0.7), rgba(11, 43, 22, 0.7)), url('/1.jpg');
             background-size: cover; 
             background-position: center top; 
             background-repeat: no-repeat;
@@ -119,7 +119,7 @@ export default function App() {
         /* Nova Estrutura de Layout Principal com Arte de Fundo Fixa */
         #hero { 
             background-color: #0b2b16; 
-            background-image: linear-gradient(rgba(11, 43, 22, 0.75), rgba(11, 43, 22, 0.75)), url('/1.png');
+            background-image: linear-gradient(rgba(11, 43, 22, 0.75), rgba(11, 43, 22, 0.75)), url('/1.jpg');
             background-size: cover;
             background-position: center top;
             background-repeat: no-repeat;
