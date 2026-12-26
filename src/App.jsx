@@ -262,7 +262,8 @@ export default function App() {
         <h3>Aclis Dedetizadora</h3>
         <p>São Paulo, ABC e Região Metropolitana.</p>
         <p>Atendimento Comercial: Segunda a Sábado - 09h às 18h</p>
-        <p>aclis@aclisdedetizadora.com.br | Telefone: (11) 94703-0789</p>
+        <p>aclis@aclisdedetizadora.com.br 
+        <p></p>Telefone: (11) 94703-0789</p>
         <div style={{marginTop: '20px'}}>
           <a href="https://www.instagram.com/aclisdedetizadora/">INSTAGRAM</a> | <a href="https://www.facebook.com/profile.php?id=61571279486510">FACEBOOK</a>
         </div>
